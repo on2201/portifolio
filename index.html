@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onesmas Mbugua | Software Engineering Student</title>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header / Hero Section -->
+    <header>
+        <div class="container hero-content">
+            <h1><i class="fas fa-laptop-code"></i> </h1>
+            <div class="hero-subhead">Software Engineering Student @ Zetech University</div>
+            <p class="hero-description">Building practical tech for Kenyan challenges · aspiring backend engineer</p>
+            
+            <div class="social-links-hero">
+                <a href="//https://github.com/on2201" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/onesmas-mbugua-442285372/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:ndunyu91@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            
+            <a href="#" class="btn-resume" id="resumeBtn"><i class="fas fa-file-alt"></i> view résumé</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- About Section -->
+        <section id="about">
+            <div class="section-header">
+                <i class="fas fa-user"></i>
+                <h2>About Me</h2>
+            </div>
+            <div class="about-text">
+                <p><i class="fas fa-quote-left" style="color: var(--primary); opacity: 0.5; margin-right: 6px;"></i> 
+                    I'm a passionate developer pursuing my <strong>B.Sc. in Software Engineering at Zetech University</strong> (2023–present). 
+                    I spend my time building web applications, exploring backend architectures, and participating in local hackathons. 
+                    Driven by the goal of creating technology that solves <strong>Kenyan-specific challenges</strong> — from duka inventory to campus transport.
+                </p>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education">
+            <div class="section-header">
+                <i class="fas fa-graduation-cap"></i>
+                <h2>Education</h2>
+            </div>
+            <div class="edu-card">
+                <div class="edu-icon">
+                    <i class="fas fa-university"></i>
+                </div>
+                <div class="edu-details">
+                    <p class="edu-title">B.Sc. Software Engineering</p>
+                    <p class="edu-meta">Zetech University · 2025 – Present</p>
+                    <div class="units">
+                        <i class="fas fa-book-open" style="margin-right: 8px; color: var(--primary);"></i>
+                        <strong>Relevant coursework:</strong> Advanced Database Systems, Object Oriented Programming, System Analysis & Design, Data Structures & Algorithms.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <div class="section-header">
+                <i class="fas fa-code"></i>
+                <h2>Tech Stack</h2>
+            </div>
+            <div class="skills-container">
+                <div class="skill-grid" id="skillsGrid">
+                    <!-- Skills will be loaded via JavaScript -->
+                </div>
+                <p class="skill-note"><i class="fas fa-terminal" style="color: var(--primary);"></i> currently leveling up</p>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <div class="section-header">
+                <i class="fas fa-folder-open"></i>
+                <h2>Recent Work</h2>
+            </div>
+            <div class="project-grid" id="projectGrid">
+                <!-- Projects will be loaded via JavaScript -->
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements">
+            <div class="section-header">
+                <i class="fas fa-trophy"></i>
+                <h2>Beyond Class</h2>
+            </div>
+            <div class="achievement-card" id="achievementsList">
+                <!-- Achievements will be loaded via JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Onesmas Mbugua · Built with <span class="footer-heart">❤️</span> at Zetech University</p>
+        <p class="footer-contact">
+            <i class="fas fa-envelope"></i> ndunyu91@gmail.com · 
+            <i class="fas fa-phone-alt"></i> +254 746289005
+        </p>
+        <p class="footer-visitor" id="visitorCounter"></p>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
